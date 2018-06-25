@@ -1,0 +1,5 @@
+###Teams Involved - Resource Details
+
+|Team       |Function or Group                               |Component    |Members     | Comments          |
+|Team#15 - Order Fulfilment Service   |Supply Chain      |OMS FO    | Product Owner - Darren Pierce Product Owner - Aviral Gupta Engineering Manager - Debasree K HoSD - Vinay A HoPD - Hemanth | |
+|Team#01 - Stock Service |Supply Chain      |Stock Service   | Product Owner - Anju Ganesh Engineering Manager - Debasree K HoSD - Vinay A HoPD - Hemanth | |
