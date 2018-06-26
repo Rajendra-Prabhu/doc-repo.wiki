@@ -9,7 +9,7 @@ Welcome to the Sample Program Management - Phase I wiki!!
 * Dependencies
 * Epic/Story
 * [Issue Link](https://github.com/Rajendra-Prabhu/doc-repo/issues)
-* [Project Status](https://github.com/Rajendra-Prabhu/doc-repo/wiki/Status-Tracker---Weakly-Scrum-of-Scrum-Update-(SoS))
+* [Project Status](https://github.com/Rajendra-Prabhu/doc-repo/wiki/Status-Tracker---Weekly-Scrum-of-Scrum-Update-(SOS))
 
 ### **Sample Program - Jira Stories**
 
