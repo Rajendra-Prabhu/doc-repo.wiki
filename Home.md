@@ -8,7 +8,7 @@ Welcome to the Sample Program Management - Phase I wiki!!
 * [Interaction/Flow Diagram](https://github.dev.global.tesco.org/KW27/platform_tescoofsapp/wiki/System-Flow---Interactions)
 * Dependencies
 * Epic/Story
-* [Issue Link](https://github.dev.global.tesco.org/KW27/platform_tescoofsapp/issues)
+* [Issue Link](https://github.com/Rajendra-Prabhu/doc-repo/issues)
 * [Project Status](https://github.dev.global.tesco.org/KW27/platform_tescoofsapp/wiki/Status-Tracker---Weakly-Scrum-of-Scrum-Update-(SoS))
 
 ### **Sample Program - Jira Stories**
